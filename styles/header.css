@@ -1,0 +1,35 @@
+header > nav {
+  &:nth-child(2) {
+    background-image: url("../assets/icons/magnifying-glass.svg");
+    background-repeat: no-repeat;
+    background-size: 2.5rem 2.5rem;
+    background-position: left 1rem center;
+    padding-left: 3rem;
+    &:hover {
+      background-image: url("../assets/icons/magnifying-glass-hover.svg");
+    }
+  }
+
+  & img {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  & span {
+    color: var(--text-color-secondary);
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+      color: var(--brand-color);
+    }
+  }
+}
+
+@media screen and (min-width: 22.5rem) {
+  header > nav {
+    align-items: center;
+    .desktop-only {
+      display: initial;
+    }
+  }
+}

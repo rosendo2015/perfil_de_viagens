@@ -1,0 +1,33 @@
+.px-1 {
+  padding-inline: 1rem;
+}
+.px-2 {
+  padding-inline: 2rem;
+}
+.py-1\.25 {
+  padding-block: 1.25rem;
+}
+.py-2 {
+  padding-block: 2rem;
+}
+.grid {
+  display: grid;
+}
+.flex {
+  display: flex;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.items-center {
+  align-items: center;
+}
+.gap-1 {
+  gap: 1rem;
+}
+.gap-2 {
+  gap: 2rem;
+}
+.desktop-only {
+  display: none;
+}
