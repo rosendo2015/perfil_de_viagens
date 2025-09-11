@@ -37,7 +37,7 @@
   }
 }
 
-@media screen and (min-width: 22.5rem) {
+@media screen and (min-width: 420px) {
   .profile-header {
     display: flex;
     align-items: center;

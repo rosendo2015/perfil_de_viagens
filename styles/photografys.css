@@ -5,15 +5,26 @@
   max-width: 100%;
   object-fit: cover;
 }
-
-@media (width >= 80em) {
+@media screen and (min-width: 768px) {
   #photografys {
     display: grid;
     gap: 1.5rem;
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
   #photografys > img {
-    width: 17.875rem;
-    height: 17.875rem;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  #photografys {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  #photografys > img {
+    width: 100%;
+    height: auto;
   }
 }
