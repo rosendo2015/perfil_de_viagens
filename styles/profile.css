@@ -1,0 +1,54 @@
+#profile {
+  & img {
+    width: 7.5rem;
+    height: 7.5rem;
+    border-radius: 50%;
+  }
+  & h1 {
+    margin-block: 1rem 0.5rem;
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    color: var(--text-color-primary);
+  }
+  & p {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-regular);
+    color: var(--text-color-secondary);
+    margin-bottom: 2rem;
+  }
+  & ul[role="list"] {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+    & img {
+      width: 1.5rem;
+      height: 1.5rem;
+      object-fit: cover;
+    }
+    & li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    a {
+      font-size: var(--fs-md);
+      color: var(--text-color-secondary);
+    }
+  }
+}
+
+@media screen and (min-width: 22.5rem) {
+  .profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .profile-info {
+    display: flex;
+    gap: 2rem;
+    width: 37rem;
+  }
+  ul {
+    width: 17.5rem;
+  }
+}

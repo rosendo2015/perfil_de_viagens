@@ -1,0 +1,19 @@
+#photografys {
+  gap: 1rem;
+}
+#photografys > img {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 80em) {
+  #photografys {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  #photografys > img {
+    width: 17.875rem;
+    height: 17.875rem;
+  }
+}
